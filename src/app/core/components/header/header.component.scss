@@ -1,0 +1,104 @@
+/* HEADER */
+.header {
+  background-color: #1f1f1f;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;      /* Necesario para el z-index */
+  z-index: 5;
+}
+
+/* CARD MI PLATA */
+.money-card {
+  padding: 0.8rem 1.2rem;
+  border-radius: 10px;
+  color: #eaeaea;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.money-card .label {
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.money-card .value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #4ecca3;
+}
+
+/* CARD PERFIL */
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  cursor: pointer;
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  z-index: 20;            /* Por encima del header */
+}
+
+/* Info del usuario */
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.profile-name {
+  font-size: 0.95rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.profile-email {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  color: #cccccc;
+}
+
+/* Imagen */
+.profile-img {
+  width: 42px;
+  height: 42px;
+  background-color: #3b3b3b;
+  border-radius: 50%;
+  border: 2px solid #4ecca3;
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 60px;
+  background: #2a2a2a;
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  width: 160px;
+  border-radius: 10px;
+  display: none;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+  z-index: 9999 !important;     /* SIEMPRE al frente */
+}
+
+.dropdown li {
+  padding: 0.7rem 1rem;
+  color: #eaeaea;
+  cursor: pointer;
+}
+
+.dropdown li:hover {
+  background: #3b3b3b;
+}
+
+/* Mostrar menú al pasar el mouse */
+.profile-card:hover .dropdown {
+  display: block;
+}

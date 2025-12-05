@@ -1,0 +1,72 @@
+<div class="sidebar">
+  <div class="top-section">
+    <div class="logo">DeudasSoft</div>
+
+    <nav class="principal-menu">
+      <!-- DASHBOARD -->
+      <div
+        class="menu-item"
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        <i class="bi bi-speedometer2"></i> Dashboard
+      </div>
+
+      <!-- INGRESOS Y GASTOS -->
+      <div class="menu-item" routerLink="/ingresos-gastos">
+        <i class="bi bi-cash-coin"></i> Ingresos y Gastos
+      </div>
+
+      <!-- AGREGAR MOVIMIENTO -->
+      <div class="submenu-item" routerLink="/transacciones/agregar">
+        <i class="bi bi-plus-circle"></i> Agregar movimiento
+      </div>
+
+      <!-- CATEGORÍAS -->
+      <div class="menu-item" routerLink="/categorias">
+        <i class="bi bi-tags"></i> Categorías
+      </div>
+
+      <!-- FLUJO DE FONDOS -->
+      <div class="menu-item" routerLink="/flujo">
+        <i class="bi bi-diagram-3"></i> Flujo de fondos
+      </div>
+
+      <!-- TRANSFERENCIAS -->
+      <div class="menu-item" routerLink="/transferencias">
+        <i class="bi bi-arrow-left-right"></i> Transferencias
+      </div>
+
+      <!-- DEUDAS -->
+      <div class="menu-item" routerLink="/deudas">
+        <i class="bi bi-journal-minus"></i> Deudas
+      </div>
+
+      <!-- AHORROS & METAS -->
+      <div class="menu-item" routerLink="/ahorros">
+        <i class="bi bi-piggy-bank"></i> Ahorros y Metas
+      </div>
+
+      <!-- SUSCRIPCIONES -->
+      <div class="menu-item" routerLink="/suscripciones">
+        <i class="bi bi-repeat"></i> Suscripciones
+      </div>
+
+      <!-- PAGOS PROGRAMADOS -->
+      <div class="menu-item" routerLink="/pagos">
+        <i class="bi bi-calendar-check"></i> Pagos programados
+      </div>
+
+      <!-- ESTADÍSTICAS -->
+      <div class="menu-item" routerLink="/estadisticas">
+        <i class="bi bi-graph-up-arrow"></i> Estadísticas
+      </div>
+
+      <!-- REPORTES -->
+      <div class="menu-item" routerLink="/reportes">
+        <i class="bi bi-download"></i> Reportes
+      </div>
+    </nav>
+  </div>
+</div>

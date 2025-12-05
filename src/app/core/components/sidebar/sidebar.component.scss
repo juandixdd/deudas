@@ -1,0 +1,162 @@
+/* Sidebar fijo y organizado */
+.sidebar {
+  background-color: #1F1F1F;
+  color: white;
+  height: 100vh;
+  width: 13rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden; /* evita desbordes */
+}
+
+/* Zona superior con scroll si es necesario */
+.top-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 0.3rem; /* evita que el scroll tape contenido */
+}
+
+.top-section::-webkit-scrollbar {
+  width: 6px;
+}
+.top-section::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 6px;
+}
+
+.logo {
+  font-weight: bolder;
+  font-size: 1.8rem;
+  -webkit-text-stroke: 1.5px #ffffff;     /* Borde blanco */
+  -webkit-text-fill-color: #0F3D2E;       /* Relleno verde */
+}
+
+
+/* Menu Items simples */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Accordion Global */
+.accordion-dark {
+  background-color: transparent;
+  border: none;
+}
+
+.accordion-btn-dark {
+  background-color: transparent;
+  color: white;
+  padding: 0.6rem;
+  font-size: 1rem;
+  display: flex;
+  gap: 0.6rem;
+}
+
+.accordion-btn-dark:not(.collapsed) {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.accordion-button::after {
+  filter: invert(1);
+}
+
+.accordion-header,
+.accordion-item {
+  border: none !important;
+}
+
+/* Body oscuro */
+.accordion-body-dark {
+  background-color: #2f2f2f;
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Submenu */
+.submenu-item {
+  padding: 0.4rem;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fff;
+}
+
+.submenu-item:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.profile-card {
+  background-color: #2d2d2d;
+  padding: 0.7rem; /* antes 1rem */
+  border-radius: 0.8rem; /* más compacta */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem; /* menos espacio entre elementos */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* FOTO más pequeña */
+.profile-photo {
+  width: 65px; /* antes 85 */
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* NOMBRE más compacto */
+.profile-name {
+  font-size: 1rem; /* antes 1.1rem */
+  font-weight: 600;
+  color: #fff;
+  margin: 0; /* evita espacios extras */
+}
+
+/* EMAIL más pequeño */
+.profile-role {
+  font-size: 0.8rem; /* antes 0.85 */
+  color: #bfbfbf;
+  margin: 0;
+}
+
+/* Menú interno más compacto */
+.profile-menu {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.profile-menu-item {
+  padding: 0.35rem 0.2rem; /* antes 0.45 */
+  font-size: 0.85rem; /* más compacto */
+  border-radius: 0.4rem;
+}
+
+.profile-menu-item:hover {
+  background-color: #3b3b3b;
+  cursor: pointer;
+}
